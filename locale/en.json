@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Power Monitor",
+    "description": "Estimates this machine's power draw, energy use, and electricity cost, with a sidebar panel."
+  }
+}

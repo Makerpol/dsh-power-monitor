@@ -1,0 +1,3 @@
+- insert:
+    - id: power-monitor
+      name: 'dsh-power-monitor'
