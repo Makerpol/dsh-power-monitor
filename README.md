@@ -23,3 +23,8 @@ dsh plugin add github:Makerpol/dsh-power-monitor
 | `cordis.patch.yml` | bundle 补丁（插入 `dsh-power-monitor` 行） |
 | `locale/zh.json`、`locale/en.json` | 中英文案 |
 | `icon.svg` | 插件图标 |
+| `assets/icon-180.png` | 市场卡片位图图标（180×180 PNG，供 awesome-dsh-plugin 等目录收录使用） |
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
