@@ -4,6 +4,8 @@ Energy and cost monitor for DeepSeek Harness — for people running LLMs locally
 
 DeepSeek Harness 能耗监控插件：在侧边栏与主面板中展示本机功耗、用电量与电费估算，并统计会话 Token 用量及按 DeepSeek API 刊例价估算的等价成本。
 
+![本机功耗、电费与 Token 成本面板预览](assets/preview.png)
+
 ## 主题：本地跑大模型，到底省了多少钱？
 
 本插件主要面向**在自己机器上跑大模型**的用户：
